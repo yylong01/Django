@@ -24,6 +24,15 @@ urlpatterns = [
     path('index/', views.index),
     path('user/list', views.user_list),
     path('tpl/', views.tpl),
+    path('something/', views.something),
+    # 用户登录
+    path('login/', views.login),
+    path('orm/', views.orm),
+
+    # 案例：用户管理
+    path('info/list/', views.info_list),
+    path('info/add/', views.info_add),
+    path('info/delete/', views.info_delete),
 
 
 
